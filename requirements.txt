@@ -1,0 +1,4 @@
+langgraph==0.2.39
+langchain-ollama==0.2.2
+langchain-core
+python-dotenv==1.0.1
